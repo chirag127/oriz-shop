@@ -1,0 +1,16 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Shop",
+  "path": "/shop/",
+  "category": "shop",
+  "description": "ORIZ shop category. Coming soon.",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": ".gitkeep",
+      "path": "/shop/.gitkeep/",
+      "status": "planned"
+    }
+  ]
+}
