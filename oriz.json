@@ -8,9 +8,10 @@
   "icon": "folder",
   "items": [
     {
-      "name": ".gitkeep",
-      "path": "/shop/.gitkeep/",
-      "status": "planned"
+      "name": "Jan Aushadhi",
+      "path": "/shop/janaushadhi/",
+      "description": "Unofficial catalog of Jan Aushadhi generic medicines: search and price compare. Not a pharmacy, not medical advice.",
+      "status": "live"
     }
   ]
 }
