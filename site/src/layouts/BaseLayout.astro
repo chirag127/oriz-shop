@@ -1,19 +1,43 @@
 ---
 import '~/styles/global.css';
-import Base from '@chirag127/oriz-shell/BaseLayout.astro';
-import Footer from '@chirag127/oriz-shell/Footer.astro';
-import Header from '@chirag127/oriz-shell/Header.astro';
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Shop', description = 'ORIZ shop: deals, price checks and buying guides. Coming soon.' } = Astro.props;
+// The site builds at / and is served at /shop/ (ORIZ_PATH_PREFIX=shop), so add the prefix for current-page marks.
+const prefix = (process.env.ORIZ_PATH_PREFIX ?? 'shop').replace(/^\/+|\/+$/g, '');
+const path = Astro.url.pathname;
+const currentPath = prefix && !path.startsWith(`/${prefix}/`) ? `/${prefix}${path}` : path;
 const nav = [
   { label: 'Shop', href: '/shop/' },
-  { label: 'All tools', href: '/tools/' },
+  { label: 'Jan Aushadhi', href: '/shop/janaushadhi/' },
 ];
+const tools = [{ label: 'All tools', href: '/tools/' }];
+const sidebar = {
+  currentPath,
+  items: [{ label: 'Shop home', href: '/shop/' }],
+  groups: [
+    {
+      label: 'Jan Aushadhi',
+      items: [
+        { label: 'Medicine catalog', href: '/shop/janaushadhi/' },
+        { label: 'Find a Kendra', href: '/shop/janaushadhi/kendra/' },
+        { label: 'About the data', href: '/shop/janaushadhi/about/' },
+      ],
+    },
+  ],
+};
 ---
 
-<Base title={title} description={description} siteName="ORIZ Shop" siteUrl="https://oriz.in" jsonLd={[]}>
-  <Header slot="header" name="ORIZ Shop" homeHref="/shop/" section="Shop" nav={nav} />
+<PageFrame
+  title={title}
+  description={description}
+  siteName="ORIZ Shop"
+  siteUrl="https://oriz.in"
+  jsonLd={[]}
+  header={{ name: 'ORIZ Shop', homeHref: '/shop/', section: 'Shop', nav, tools, currentPath }}
+  sidebar={sidebar}
+  footer={{ name: 'ORIZ Shop', blurb: 'Shopping help for India.', sectionTitle: 'Shop', links: nav, more: tools }}
+>
   <slot />
-  <Footer slot="footer" name="ORIZ Shop" blurb="Shopping help for India." sectionTitle="Shop" links={nav} toolsTitle="Shop" tools={[]} more={[]} credit="AGPL-3.0-or-later open source." />
-</Base>
+</PageFrame>
