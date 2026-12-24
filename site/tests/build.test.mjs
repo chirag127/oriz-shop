@@ -40,13 +40,12 @@ test('shop hub link grid uses kit link cards with descriptions', () => {
   assert.match(html, /data-oriz-card-description/, 'cards need a one-line description');
 });
 
-test('shop hub has the kit footer with AGPL-3.0-or-later and no MIT wording', () => {
+test('shop hub has the kit footer with MIT', () => {
   const html = hubHtml();
   const footer = html.match(/<footer[\s\S]*?<\/footer>/)?.[0];
   assert.ok(footer, 'footer is missing');
-  assert.match(footer, /Open source under <a[^>]*>AGPL-3\.0-or-later<\/a>/);
+  assert.match(footer, /Open source under <a[^>]*>MIT<\/a>/);
   assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
-  assert.doesNotMatch(html, /\bMIT\b/);
   assert.doesNotMatch(html, /Cookie policy/);
 });
 
