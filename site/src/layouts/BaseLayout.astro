@@ -1,6 +1,6 @@
 ---
 import '~/styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Shop', description = 'ORIZ shop: deals, price checks and buying guides. Coming soon.' } = Astro.props;
@@ -35,9 +35,15 @@ const sidebar = {
   siteName="ORIZ Shop"
   siteUrl="https://oriz.in"
   jsonLd={[]}
-  header={{ name: 'ORIZ Shop', homeHref: '/shop/', section: 'Shop', nav, tools, currentPath }}
+  header={{ name: 'ORIZ Shop', homeHref: '/shop/', nav, tools, currentPath }}
   sidebar={sidebar}
-  footer={{ name: 'ORIZ Shop', blurb: 'Shopping help for India.', sectionTitle: 'Shop', links: nav, more: tools }}
+  footer={{ name: 'ORIZ Shop', blurb: 'Shopping help for India.', sectionTitle: 'Shop', links: nav, more: tools, copyright: 'Open source under ', license: 'MIT',
+    home: { label: 'Oriz home', href: '/' },
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ], sourceHref: 'https://github.com/chirag127/oriz-shop' }}
 >
   <slot />
 </PageFrame>
