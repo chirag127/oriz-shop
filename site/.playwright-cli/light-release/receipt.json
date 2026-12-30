@@ -1,0 +1,96 @@
+{
+  "output": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-shop\\site\\out",
+  "treeSha256": "509b5ee3515e49eeace42b49f95c4bed57295a7a106c20722b459bdc0b994217",
+  "fileCount": 19,
+  "inventory": [
+    {
+      "file": ".gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "b165d8821708855e7ee4f5352955905547bda36bef3d94108d2aa37b7781d690"
+    },
+    {
+      "file": "index.html",
+      "sha256": "4074c77445f8eec77b1a67d62a7b244be23b555b9c5dfa5aa8c8a64188de08cf"
+    },
+    {
+      "file": "shop/_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "shop/_astro/command-palette.CUW08sYP.js",
+      "sha256": "d2d15bb1a4de53f31b50fed1d6cc058af594930b26d58778e7be857f984dad6f"
+    },
+    {
+      "file": "shop/_astro/index.Bd3n_Ex5.css",
+      "sha256": "cdf2051cabfa8590d5c75c4d47351b80e19de13705dcf18902784c0c0d30318e"
+    },
+    {
+      "file": "shop/_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/MedSearch.qIwPHonw.js",
+      "sha256": "d16e6a9141279f274e561d36ddfb12adf5c1a3a4619f6e52bf0e7cca24b0172a"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/Notice.B6_gfZpR.css",
+      "sha256": "faddd3b73352668b105b0a710fa3b2419ef3feb8fbee80f7c8d0d8c969baad41"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/client.DLTbYc1h.js",
+      "sha256": "104a1f78d5099fe6f9b1a5a73b049914a8a1dfc21c29b9727052e212c35cf746"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/command-palette.B3KMexWp.js",
+      "sha256": "230f6f6aeb5cd7909b17c4d6cb86d47525e1a101ccf4f12c7480eee9049755eb"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/jsx-runtime.vjT5yXKw.js",
+      "sha256": "cc9325be3cbb0a2f449182c40549dc65bfbdae49a2e3dd5c0310a2303a5235ff"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/react-dom.D2JoHobY.js",
+      "sha256": "598b59bf5533f7029872cf50f51a3309cef588d0fe78256286198de4192c636c"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/react.BRuyTisD.js",
+      "sha256": "ead57d076ac4f2c4b7bce5c493a402b54240690547ddf60aad4362448caa3b3b"
+    },
+    {
+      "file": "shop/janaushadhi/_astro/rolldown-runtime.Dl_DZoUm.js",
+      "sha256": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89"
+    },
+    {
+      "file": "shop/janaushadhi/about/index.html",
+      "sha256": "e4ec07b50598581080bbd7154a579c850cda472001ca091e1822fe1617d61821"
+    },
+    {
+      "file": "shop/janaushadhi/index.html",
+      "sha256": "b9995e6826458923e7250c600f654fc1bef6c407a17453e19e294186d5223f55"
+    },
+    {
+      "file": "shop/janaushadhi/kendra/index.html",
+      "sha256": "3dc476b6ac40eea7c7e06459ee319d9666eadedf91f45ff41ae8933d48096b95"
+    },
+    {
+      "file": "shop/janaushadhi/meds.json",
+      "sha256": "52b636bc41dbc1442a0024ef84aa3ce726d1bc0310e1e5dc16b5a7337697c9e6"
+    }
+  ],
+  "noticeSha256": "b165d8821708855e7ee4f5352955905547bda36bef3d94108d2aa37b7781d690",
+  "sourceOutputNoticeEqual": true,
+  "babelLicenseComplete": true,
+  "nonNoticeBytesUnchangedFromTree": "6d4b7d9fc61a94094e72985e7b52ca67fd7134780e893b8ca88565cad914b86d",
+  "childFileCount": 12,
+  "childOutputEqualsMounted": true,
+  "medsCsvSha256": "ccd0ce10decff69fd862ab73d99cba8fa9ef3432451446eb95514630979c9301",
+  "medsJsonSha256": "52b636bc41dbc1442a0024ef84aa3ce726d1bc0310e1e5dc16b5a7337697c9e6",
+  "assemblyLog": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-shop\\site\\.playwright-cli\\light-release\\assembly.log",
+  "assembly": "Astro hub and transactional child packaging exit 0",
+  "packagingTests": "27 passed; one Windows file-symlink permission skip",
+  "browser": "Isolated Orca: hub dark-OS initial light; saved Dark reload; System persisted to child; child Light reload; paracetamol returned 43 of 2439; mobile width 390 no overflow",
+  "heldFor": "Parent fresh staging with root CI 52649350434 artifact 18199605094 article shop/compare-before-you-buy; no deployment"
+}
